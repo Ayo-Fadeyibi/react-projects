@@ -1,0 +1,48 @@
+@import url('https://fonts.googleapis.com/css2?family=Archivo+Black&family=Bitcount+Single:wght@100..900&family=Libertinus+Keyboard&family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&family=Playwrite+IT+Moderna:wght@100..400&family=Roboto:ital,wght@0,100..900;1,100..900&family=Winky+Rough:ital,wght@0,300..900;1,300..900&display=swap');
+
+.landingPage{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    background-color: #f5f5f5;
+}
+
+.landingPageText{
+    width: 45%;
+}
+
+.landingPageText button{
+    padding: 10px;
+    font-size: 14px;
+    background-color: black;
+    color: #f4f4f4;
+    border: none;
+    border-radius: 35px;
+    width: 25%;
+    cursor: pointer;
+}
+
+.landingPageText .text{
+    display: flex;
+    justify-content: space-between; 
+    margin-top: 30px;
+}
+
+.text1{
+    border-right: 1px solid black;
+    padding-right: 30px;
+}
+
+.text2{
+    border-right: 1px solid black;
+    padding-right: 30px;
+}
+
+.textChild1{
+    font-size: 6vh;
+    font-family: "Archivo Black", sans-serif;
+    font-weight: bold;
+    color: black;
+}

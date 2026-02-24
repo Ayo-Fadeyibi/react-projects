@@ -8,7 +8,7 @@ const Navbar = () => {
   return (
     <div className="navbar">
         <div className="logo">
-            <h1>E.com</h1>
+            <h1>E.COM</h1>
         </div>
         <div className="links">
             <p>Shop</p>
