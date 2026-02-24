@@ -1,0 +1,30 @@
+.navbar {
+    display: flex;
+    gap: 100px;
+    justify-content: center;
+    align-items: center;
+}
+
+.links{
+    display: flex;
+    gap: 20px;
+}
+
+.cartAndProfile{
+    display: flex;
+    gap: 20px;
+}
+
+.searchBox{
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    align-items: center;
+}
+
+.searchBox input{
+    padding: 5px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    width: 300px;
+}   
