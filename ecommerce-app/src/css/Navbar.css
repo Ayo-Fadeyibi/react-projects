@@ -39,7 +39,7 @@
 }
 
 .links a:hover {
-    color: var(--accent-color);
+    color: #979797;
 }
 
 .searchBox {
@@ -82,6 +82,15 @@
 }
 
 .cartAndProfile .profile-icon:hover {
+    transform: translateY(-2px);
+}
+
+.cart-icon{
+    color: var(--text-primary);
+    transition: transform 0.2s;
+}
+
+.cart-icon:hover {
     transform: translateY(-2px);
 }
 
@@ -142,7 +151,7 @@
 .profileHoverContent a:hover,
 .profileHoverContent p:hover {
     background-color: #f1f2f6;
-    color: var(--accent-color);
+    font-weight: bold
 }
 
 /* Separation for the Logout button */

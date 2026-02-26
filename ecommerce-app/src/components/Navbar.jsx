@@ -31,7 +31,7 @@ const Navbar = () => {
 
       <div className="cartAndProfile">
         <Link to="/cart">
-          <IoCartOutline size={22} className="nav-icon" />
+          <IoCartOutline size={22} className="cart-icon" />
         </Link>
 
         <div className="profileHover" onClick={toggleMenu}>
