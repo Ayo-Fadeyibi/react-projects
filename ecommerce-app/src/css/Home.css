@@ -100,3 +100,19 @@
         gap: 20px;
     }
 }
+
+.logos{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 60px;
+    margin-top: 40px;
+    background-color: black;
+}
+
+.logos img {
+    width: 16%;
+    height: auto;
+    filter: grayscale(100%); /* Grayscale for a more cohesive look */
+    transition: var(--transition);
+}
