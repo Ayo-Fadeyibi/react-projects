@@ -32,9 +32,11 @@
 }
 
 .loginForm {
-    width: 100%;
+    width: 80%;
     max-width: 400px;
     padding: 40px;
+    background: #f4f4f4;
+    border-radius: 20px;
 }
 
 .loginForm h2 {
