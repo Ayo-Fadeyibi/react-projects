@@ -9,13 +9,21 @@
 
 .navbar {
     display: flex;
-    justify-content: space-between; /* Better than center for real-world layouts */
+    justify-content: space-between; 
     align-items: center;
     padding: 15px 5%;
     background-color: var(--bg-color);
     position: sticky;
     top: 0;
     z-index: 1000;
+}
+
+.logo a {
+    text-decoration: none;
+    color: var(--text-primary);
+    font-size: 1.5rem;
+    font-weight: bold;
+    transition: color 0.3s ease;
 }
 
 .links {
@@ -39,7 +47,7 @@
     align-items: center;
     background: #f1f2f6;
     padding: 5px 15px;
-    border-radius: 20px; /* Modern pill shape */
+    border-radius: 20px; 
     border: 1px solid transparent;
     transition: all 0.3s ease;
 }
@@ -77,24 +85,82 @@
     transform: translateY(-2px);
 }
 
+.profileHover {
+    position: relative; /* Essential for the absolute dropdown to align correctly */
+}
+
 .profileHoverContent {
     display: none;
     position: absolute;
-    top: 70px;
-    background: white;
+    top: 50px; /* Adjusted to sit right below the icon */
+    right: 0;   /* Aligns the menu to the right edge of the icon */
+    min-width: 180px;
+    background: var(--bg-color);
     border: 1px solid var(--border-color);
-    border-radius: 8px;
-    box-shadow: var(--shadow);
-    padding: 10px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1); /* Deeper shadow for depth */
+    padding: 8px;
+    animation: fadeInSlide 0.2s ease-out;
+    z-index: 1001;
 }
 
-/* Show the profile hover content on hover */
-.profileHover:hover .profileHoverContent {
+/* Create a little arrow pointing up */
+.profileHoverContent::before {
+    content: "";
+    position: absolute;
+    top: -6px;
+    right: 15px;
+    width: 10px;
+    height: 10px;
+    background: var(--bg-color);
+    border-left: 1px solid var(--border-color);
+    border-top: 1px solid var(--border-color);
+    transform: rotate(45deg);
+}
+
+.profileHoverContent.active{
+    display: flex;
+    flex-direction: column;
+}
+
+/* Modern Menu Item Styling */
+.profileHoverContent p, 
+.profileHoverContent a {
+    text-decoration: none;
+    color: var(--text-primary);
+    padding: 10px 15px;
+    font-size: 14px;
+    font-family: "Nunito Sans", sans-serif;
+    border-radius: 6px;
+    border-bottom: none; /* Removed the harsh black border */
+    transition: background 0.2s ease;
+    text-align: left; /* Align left for better readability */
     display: block;
 }
 
-.profileHoverContent p{
-   border-bottom: 1px solid black;
-   text-align: center;
-   font-size: 14px;
+/* Highlight effect instead of a border */
+.profileHoverContent a:hover,
+.profileHoverContent p:hover {
+    background-color: #f1f2f6;
+    color: var(--accent-color);
+}
+
+/* Separation for the Logout button */
+.profileHoverContent .logout-link {
+    border-top: 1px solid var(--border-color);
+    margin-top: 5px;
+    padding-top: 12px;
+    color: #e74c3c; /* Red for logout/danger actions */
+}
+
+/* Smooth Entrance Animation */
+@keyframes fadeInSlide {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
 }
