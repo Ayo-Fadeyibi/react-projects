@@ -3,6 +3,7 @@ import '../css/Navbar.css'
 import { IoCartOutline } from "react-icons/io5";
 import { CgProfile } from "react-icons/cg";
 import { IoSearch } from "react-icons/io5";
+import { Link } from 'react-router-dom';
 
 const Navbar = () => {
   return (
@@ -29,7 +30,7 @@ const Navbar = () => {
                         <p>My Orders</p>
                         <p>My Wishlist</p>
                         <p>My Cart</p>
-                        <p>Login</p>
+                        <Link to='/login'><p>Login</p></Link>
                     </div>  
             </div>
         </div>
