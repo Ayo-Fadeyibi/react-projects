@@ -22,7 +22,16 @@ const Navbar = () => {
         </div>
         <div className="cartAndProfile">
             <IoCartOutline size={20}/>
-            <CgProfile size={20}/>
+            <div className="profileHover">
+                 <CgProfile size={20} className='profile-icon'/>
+                    <div className="profileHoverContent">   
+                        <p>My Profile</p>
+                        <p>My Orders</p>
+                        <p>My Wishlist</p>
+                        <p>My Cart</p>
+                        <p>Login</p>
+                    </div>  
+            </div>
         </div>
     </div>
   )

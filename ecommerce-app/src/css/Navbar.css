@@ -68,9 +68,6 @@
 
 /* Adding a 'Call to Action' feel to the Profile or Cart */
 .cartAndProfile .profile-icon {
-    background: var(--accent-color);
-    color: white;
-    padding: 8px 16px;
     border-radius: 8px;
     cursor: pointer;
     transition: transform 0.2s;
@@ -78,4 +75,26 @@
 
 .cartAndProfile .profile-icon:hover {
     transform: translateY(-2px);
+}
+
+.profileHoverContent {
+    display: none;
+    position: absolute;
+    top: 70px;
+    background: white;
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    box-shadow: var(--shadow);
+    padding: 10px;
+}
+
+/* Show the profile hover content on hover */
+.profileHover:hover .profileHoverContent {
+    display: block;
+}
+
+.profileHoverContent p{
+   border-bottom: 1px solid black;
+   text-align: center;
+   font-size: 14px;
 }
