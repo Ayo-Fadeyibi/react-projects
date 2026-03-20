@@ -34,6 +34,9 @@ const LandingPage = () => {
         <img src="https://image2url.com/r2/default/images/1772074772132-2b2929f7-0570-40d6-8cb3-a0d5789b525a.webp" alt="" />
         <img src="https://image2url.com/r2/default/images/1772074821844-882a96b6-4c8d-4dc1-9cf8-62d7360ca3bc.jpg" alt="" />
       </section>
+      <section className="newArrivals">
+        <h2>New Arrivals</h2>
+      </section>
     </div>
   )
 }
